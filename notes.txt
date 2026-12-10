@@ -1,0 +1,9 @@
+If we find icon so we can use REMIX ICON APP.
+We provide display flex only for parent div.
+BLOCK ELEMENT - By default, a block element can taken up 100% of the screen width. Therefore, if we create a new element after a block element , that new element can will appear below it.
+INLINE ELEMENT - If we create multiple inline element, all those element will appear on the same line.
+REASON - By default, an inline element does not occupy the full width of the screen.
+         We can assign both width and height properties in block elements.
+         We cannot assign both width and height properties in inline elements. They cannot support this properties.
+         We can convert block element into inline element by using the display inline property.
+         If we use the 'display: inline-block' property, we can assign width and height properties to an element and bring it into a single line.
